@@ -1,1 +1,1 @@
-Welcome to the ehr-omop wiki!
+Welcome to the AI-READi EHR-OMOP wiki!
