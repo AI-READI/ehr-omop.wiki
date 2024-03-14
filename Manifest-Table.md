@@ -1,7 +1,7 @@
 # Manifest table explained 
 
 #####  The Manifest Table ( manifest.csv ) 
-With each data payload, we need a table containing information about the sending site, as well as some metadata about the extract. The table below defines the column names in the manifest table. We are requesting that each site provide a manifest table with each payload. Manifest table contains one row of data with the following information and submitted with each payload zip file.
+Each data payload requires a manifest table, including sending site information and metadata about the extract. The table below specifies column names for the manifest table. We request that each site includes this table with every payload zip file, containing one row of data with the following information.
 
 * SITE_ABBREV – Abbreviation of the site name
 * SITE_NAME – Name of the site
