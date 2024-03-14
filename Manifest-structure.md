@@ -1,4 +1,4 @@
-# Manifest.csv explained
+# Manifest.csv 
 
 ## Below is the manifest table column names. Manifest tble contains one row of data with the following information.
 
