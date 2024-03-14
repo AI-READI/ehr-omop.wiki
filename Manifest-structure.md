@@ -1,6 +1,6 @@
 # Manifest.csv 
 
-## Below is the manifest table column names. Manifest tble contains one row of data with the following information.
+## Below is the manifest table column names. Manifest tble contains one row of data with the following information and submitted with each payload.
 
 * SITE_ABBREV – Abbreviation of the site name
 * SITE_NAME – Name of the site
