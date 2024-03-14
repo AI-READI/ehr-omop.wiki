@@ -1,4 +1,6 @@
-# Manifest.csv – this table contains one row with the following information. Below is the manifest table column names:
+# Manifest.csv – this table contains one row with the following information. 
+
+## Below is the manifest table column names:
 
 * SITE_ABBREV – Abbreviation of the site name
 * SITE_NAME – Name of the site
